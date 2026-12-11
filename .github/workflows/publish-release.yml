@@ -43,6 +43,8 @@ jobs:
               notes="${notes} This build is only for Minecraft 26.1.2 and Java 25."
               latest_flag="--latest=false"
               prerelease_flag="--prerelease"
+            elif [[ "$name" == *"+mc26.2" ]]; then
+              notes="${notes} This build is for Minecraft 26.2 and Java 25. Meow is transitioning from cheat/macro functionality to a quality-of-life helper mod; this release contains helper-only features and no automated gameplay, combat, or cheat behavior."
             elif [[ "$name" == *"+mc1.21.11" ]]; then
               notes="${notes} Final Minecraft 1.21.11 line. Switch to Minecraft 26.1.2 for future updates."
             fi
